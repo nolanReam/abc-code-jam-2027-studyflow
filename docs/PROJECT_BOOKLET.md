@@ -28,9 +28,9 @@ HTML describes the views and forms. CSS arranges them for phones and desktops. J
 
 Possible extensions include tags, printable review sheets, or a session history. StudyFlow is one possible approach. Develop your own idea and follow the competition’s published rules.
 
-**Demo link** · [Project director to add]
+**Demo** · [Open StudyFlow](https://nolanream.github.io/abc-code-jam-2027-studyflow/)
 
-**Source link** · [Project director to add]
+**Source code** · [StudyFlow on GitHub](https://github.com/nolanReam/abc-code-jam-2027-studyflow)
 
 ## Booklet screenshots
 
