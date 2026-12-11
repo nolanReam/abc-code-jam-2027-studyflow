@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StudyFlow — Smart Study Planner</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="studyflow-data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="icon-book" viewBox="0 0 24 24"><path d="M5 5h13v14H5a2 2 0 0 1 0-4h13M5 15V5m4 4h5m-5 3h3"/></symbol>
+    <symbol id="icon-dashboard" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></symbol>
+    <symbol id="icon-topics" viewBox="0 0 24 24"><path d="M3 8V6a2 2 0 0 1 2-2h5l3 3h6a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM3 10h18"/></symbol>
+    <symbol id="icon-library" viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="13" rx="2"/><path d="M7 4h10M8 12h8m-8 4h5"/></symbol>
+    <symbol id="icon-study" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="m10 8 6 4-6 4z"/></symbol>
+    <symbol id="icon-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+  </svg>
+  <a class="skip" href="#view-title">Skip to content</a>
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-mark"><svg aria-hidden="true"><use href="#icon-book"></use></svg></span>
+      <div><strong>StudyFlow</strong><span>Smart study planner</span></div>
+    </div>
+    <nav aria-label="Main navigation">
+      <button data-view="dashboard"><svg aria-hidden="true"><use href="#icon-dashboard"></use></svg>Dashboard</button>
+      <button data-view="topics"><svg aria-hidden="true"><use href="#icon-topics"></use></svg>Study topics</button>
+      <button data-view="library"><svg aria-hidden="true"><use href="#icon-library"></use></svg>Flashcard library</button>
+      <button data-view="study"><svg aria-hidden="true"><use href="#icon-study"></use></svg>Study session</button>
+    </nav>
+    <div class="collection">
+      <strong>Your collection</strong>
+      <p id="collection-note"></p>
+      <button class="text-button" id="reset">Start fresh</button>
+    </div>
+  </aside>
+  <main id="main">
+    <p class="notice" id="storage-note" role="status" hidden></p>
+    <p class="sr-only" id="announcement" role="status"></p>
+    <header class="page-header">
+      <div><h1 id="view-title" tabindex="-1"></h1><p id="view-description"></p></div>
+      <div id="view-action"></div>
+    </header>
+    <div id="view-content"></div>
+    <noscript>Enable JavaScript to use StudyFlow.</noscript>
+  </main>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <form id="dialog-form">
+      <h2 id="dialog-title"></h2>
+      <div id="dialog-fields"></div>
+      <p id="dialog-error" class="error" role="alert" hidden></p>
+      <div class="actions dialog-actions">
+        <button type="button" class="button" id="cancel">Cancel</button>
+        <button type="submit" class="button primary" id="confirm"></button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>
